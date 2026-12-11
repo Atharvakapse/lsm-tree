@@ -1,0 +1,30 @@
+# Compiled binaries and object files
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+main.out
+
+# CMake / Build directories
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+Makefile.cmake
+cmake_install.cmake
+
+# Runtime LSM disk run files generated during execution
+C_*.txt
+
+# IDE & Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
